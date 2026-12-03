@@ -1,0 +1,25 @@
+#Workflow
+#Should have name
+name: hello
+
+#on tells when the workflow should run
+  workflow_dispatch:
+
+#Jobs
+#Should be inside the workflow
+#JObs tells what the workflow should do, it is an object so needs identation
+jobs:
+  say-hello:
+  #creats an Ephermal(Short time) Container with ubuntu running
+    runs-on: ubuntu-latest
+    #that ephermal container will have steps to execute, hence name those steps and use run: run has the command
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
+
+
+#Steps
+#Should be inside the job
+
+#Actions
+#Should be inside the steps
